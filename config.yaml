@@ -1,0 +1,14 @@
+num_queries: 24
+qem_backend: cpp
+seed: 44
+epochs: 120
+batch_size: 4
+micro_batch_size: 4
+workers: 4
+new_lr: 0.0007
+decoder_lr: 0.0001
+weight_decay: 0.01
+gradient_clip: 1.0
+warmup_epochs: 5
+min_lr_factor: 0.01
+save_interval: 200
