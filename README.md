@@ -1,5 +1,7 @@
 # GUTooth: 3D Teeth Segmentation via Geometric Unwrapping
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.18635-b31b1b.svg)](https://arxiv.org/abs/2612.18635)
+
 GUTooth combines single-image prediction with original-surface supervision for 3D tooth segmentation and identification. **Boundary-Relaxed Geometric Encoding (BRGE)** constructs a low-distortion normal map of the full dental arch together with explicit original-surface correspondences. Built on SAM2, the network automatically predicts tooth masks and identities from the normal map, while cross-domain supervision performs instance matching and mask supervision at sampled original vertices to reduce the influence of local compression during training. At inference, mask logits and tooth identities are mapped back to the original mesh vertices. GUTooth outperforms evaluated baselines on Teeth3DS and transfers directly to 3D-IOSSeg without target-dataset training.
 
 ![Method overview](assets/method_overview.png)
@@ -102,3 +104,15 @@ python evaluate.py --cache data/iosseg_cache --predictions results/iosseg --data
 ```
 
 Transfer evaluation on 3D-IOSSeg reports OA, T-mIoU, Dice, and B-IoU on the original mesh vertices.
+## Citation
+
+If you find this work useful, please cite:
+
+```bibtex
+@article{xu2026gutooth,
+  title={GUTooth: 3D Teeth Segmentation via Geometric Unwrapping},
+  author={Xu, Wangyang and Qiao, Xin and Wan, Chenyou and Qi, Kun and Ge, Chenyang and Du, Shaoyi},
+  journal={arXiv preprint arXiv:2612.18635},
+  year={2026}
+}
+```
